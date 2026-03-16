@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "game (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "game (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
